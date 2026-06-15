@@ -1,0 +1,21 @@
+{
+  "name": "uts-personal-finance",
+  "version": "1.0.0",
+  "description": "UTS — Personal Finance API · Web Advanced Development",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "db:migrate": "npx prisma migrate dev",
+    "db:seed": "node prisma/seed.js",
+    "db:reset": "npx prisma migrate reset --force"
+  },
+  "dependencies": {
+    "@prisma/client": "5.22.0",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4",
+    "prisma": "5.22.0"
+  }
+}
